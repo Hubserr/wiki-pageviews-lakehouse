@@ -1,5 +1,5 @@
 line-length = 100
-
+extend-exclude = ["airflow/.astro"]
 [lint]
 select = ["E", "F", "I", "UP"]
 

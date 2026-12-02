@@ -1,3 +1,3 @@
 [tool.pytest.ini_options]
-testpaths = ["airflow/tets"]
+testpaths = ["airflow/tests"]
 pythonpath = ["airflow"]
