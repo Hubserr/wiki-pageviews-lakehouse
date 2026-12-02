@@ -11,7 +11,8 @@ CREATE SCHEMA IF NOT EXISTS workspace.silver
 CREATE SCHEMA IF NOT EXISTS workspace.gold
     COMMENT 'Business-ready data: dimensional model (facts and dimensions)';
 
--- Requires storage crediential and external location (databricks->catalog->connect)
+-- Requires a storage credential (IAM role with read-only access to the bucket)
+-- and an external location for s3://hubserr-wiki-pageviews-landing/ (Databricks: Catalog -> Connect)
 CREATE EXTERNAL VOLUME IF NOT EXISTS workspace.landing.pageviews_s3
     LOCATION 's3://hubserr-wiki-pageviews-landing/pageviews/'
     COMMENT 'Raw Wikimedia pageview dump files (.gz)';
