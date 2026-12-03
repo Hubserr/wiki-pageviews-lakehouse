@@ -17,6 +17,7 @@ notebooks/explore/
 
 # dbt 
 profiles.yml
+!airflow/include/dbt/wiki_pageviews/ci/profiles.yml
 **/target/
 **/dbt_packages/
 logs/
