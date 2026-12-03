@@ -29,3 +29,25 @@ jobs:
 
       - name: Run unit test
         run: pytest -v
+        
+  dag-tests:
+    needs: lint-and-test
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out code
+        uses: actions/checkout@v7
+
+      - name: Install astro
+        uses: astronomer/setup-astro-cli@v0.0.1
+        with:
+          version: "1.47.0"
+
+      - name: Add Astro CLI to PATH
+        run: echo "$HOME/.local/bin" >> "$GITHUB_PATH"
+
+      - name: Astro version
+        run: astro version
+      
+      - name: Run dag tests
+        working-directory: airflow
+        run: astro dev pytest tests/dags
