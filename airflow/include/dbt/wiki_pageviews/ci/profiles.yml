@@ -1,0 +1,11 @@
+wiki_pageviews:
+  outputs:
+    ci:
+      catalog: workspace
+      host: "{{ env_var('DATABRICKS_HOST') }}"
+      http_path: "{{ env_var('DATABRICKS_HTTP_PATH') }}"
+      schema: dbt_ci
+      threads: 4
+      token: "{{ env_var('DATABRICKS_TOKEN') }}"
+      type: databricks
+  target: ci
