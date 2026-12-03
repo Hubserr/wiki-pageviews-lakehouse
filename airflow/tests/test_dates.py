@@ -53,4 +53,4 @@ def test_resolve_process_date_correct(logical_date, today, expected_date):
 def test_resolve_process_date_incorrect(logical_date, today, expected_date):
 
     with pytest.raises(ValueError):
-        date = resolve_process_date(logical_date, today)
+        resolve_process_date(logical_date, today)
