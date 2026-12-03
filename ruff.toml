@@ -1,5 +1,6 @@
 line-length = 100
 extend-exclude = ["airflow/.astro"]
+builtins = ["spark", "dbutils"]
 [lint]
 select = ["E", "F", "I", "UP"]
 
