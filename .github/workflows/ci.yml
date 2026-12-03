@@ -74,7 +74,7 @@ jobs:
 
       - name: Install dbt-utils
         working-directory: airflow/include/dbt/wiki_pageviews
-        run: dbt depts
+        run: dbt deps
 
       - name: Build dbt
         working-directory: airflow/include/dbt/wiki_pageviews
